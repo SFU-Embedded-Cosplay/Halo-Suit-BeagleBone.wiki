@@ -1,0 +1,3 @@
+[submodule "halo-project.wiki"]
+	path = halo-project.wiki
+	url = https://github.com/SFU-Embedded-Cosplay/halo-project.wiki.git
