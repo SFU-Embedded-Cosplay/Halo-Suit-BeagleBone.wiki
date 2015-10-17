@@ -1,1 +1,1 @@
-Welcome to the Halo-Suit-BeagleBone wiki!
+Please redirect here https://github.com/SFU-Embedded-Cosplay/Halo-General/wiki
